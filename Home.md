@@ -6,7 +6,7 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[こちら](Results)
+[answer一覧](Results)
 
 - リスト1
 - リスト2
